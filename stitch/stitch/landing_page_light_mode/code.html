@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Business OS - AI Accounting for Indian MSMEs</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2463eb",
+              "primary-dark": "#1d4ed8",
+              "background-light": "#f8fafc", /* Updated to match request better */
+              "background-dark": "#111621",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1e293b",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "0.75rem",
+              xl: "1rem",
+              "2xl": "1.5rem",
+            },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light text-slate-900 font-body antialiased selection:bg-primary/20 selection:text-primary">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 bg-surface-light/80 backdrop-blur-md">
+<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-2">
+<div class="flex size-8 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">dataset</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-slate-900">Business OS</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Features</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Pricing</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Resources</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden sm:inline-flex h-9 items-center justify-center rounded-lg px-4 text-sm font-medium text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 transition-colors">
+                    Login
+                </button>
+<button class="inline-flex h-9 items-center justify-center rounded-lg bg-primary px-4 text-sm font-medium text-white shadow hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 transition-colors">
+                    Sign Up
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+<div class="relative overflow-hidden rounded-2xl bg-slate-900 shadow-xl">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Dashboard analytics on a laptop screen" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCnshoc-sZOQOgk2re8BhEVocw047K_fqW_vsW1BmkOIXiyZqqkbjCzqYGGFbjI6WFTjpeNPlGhDi2lqM5cQCgGVeVSeKylursd-SYBgxHk5cpoEA-49prXNa8Q8VqFcneoPuIjr1onI4wTQOMeoeqyzajbPJXCZqTb_V0tyDjevdEEbTyJwCm6lsS4ueiTjhumRSUVWBoJmT1FOFR1EuMWsI7_65rjBVMWyX19xqAzhBTg8PjD7Fv15CJIxe1ug1nBMkjmArNuR8o2');"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-slate-900/90 to-slate-900/40"></div>
+<div class="relative z-10 flex flex-col items-center justify-center gap-8 px-6 py-16 text-center sm:px-12 lg:py-24">
+<div class="max-w-3xl space-y-4">
+<span class="inline-flex items-center rounded-full bg-primary/20 px-3 py-1 text-xs font-medium text-blue-200 ring-1 ring-inset ring-primary/40">
+                            New: AI GST Filing 🚀
+                        </span>
+<h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                            Run Your Entire Business From One AI Dashboard
+                        </h1>
+<p class="mx-auto max-w-2xl text-lg text-slate-200 sm:text-xl">
+                            The all-in-one accounting, compliance, and growth platform for Indian MSMEs. Automate GST, invoicing, and cash flow with AI.
+                        </p>
+</div>
+<div class="flex flex-col gap-4 sm:flex-row sm:justify-center">
+<button class="inline-flex h-12 min-w-[160px] items-center justify-center rounded-lg bg-primary px-6 text-base font-semibold text-white shadow-lg transition-all hover:bg-primary-dark hover:shadow-blue-500/25 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-slate-900">
+                            Start Free Trial
+                        </button>
+<button class="inline-flex h-12 min-w-[160px] items-center justify-center rounded-lg bg-white/10 px-6 text-base font-semibold text-white backdrop-blur-sm transition-all hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-slate-900">
+<span class="material-symbols-outlined mr-2 text-[20px]">play_circle</span>
+                            Book Demo
+                        </button>
+</div>
+<div class="mt-8 flex items-center justify-center gap-8 opacity-70 grayscale">
+<!-- Trust Badges placeholder style -->
+<div class="text-xs text-slate-400 font-medium tracking-widest uppercase">Trusted by 5,000+ Indian Businesses</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+<div class="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+<div class="max-w-2xl space-y-4">
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Everything you need to grow</h2>
+<p class="text-lg text-slate-600">
+                        Replace fragmented tools with a single operating system designed for modern Indian businesses.
+                    </p>
+</div>
+<button class="inline-flex items-center text-sm font-semibold text-primary hover:text-primary-dark group">
+                    Explore all features
+                    <span class="material-symbols-outlined ml-1 text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+</div>
+<div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+<!-- Feature 1 -->
+<div class="group relative flex flex-col gap-4 overflow-hidden rounded-2xl bg-white p-2 shadow-sm ring-1 ring-slate-200 transition-shadow hover:shadow-md">
+<div class="aspect-video w-full overflow-hidden rounded-xl bg-slate-100">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Graph showing business growth and invoices" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCN_lVdbWogzvO0PNksyv2KNqNM4Z4k8V_CznJCNKJXc-fo1hSKEERUxczgt_wp5vcn99TL6bbdOnOG2hNB8jHYWX1tUf0FdzWBIOhfN7oXZ3pse9o2I6OUEXQ1F8C4Cv2RRfGOogPRCIArl42I8M637qVfwbhbBurGN4As129UouQUc45uM_aYQei6ucta0iHRWE8I86J_KDyAZm8lSnSORPVwY5zOIcTc7V_pVwwpbQwwLQZV1Uo0kE0Br9atl9XUUNg3ykMiW1_X');"></div>
+</div>
+<div class="px-4 pb-4">
+<div class="mb-2 flex size-10 items-center justify-center rounded-lg bg-blue-50 text-primary">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<h3 class="text-lg font-semibold text-slate-900">Smart Invoicing</h3>
+<p class="mt-2 text-sm text-slate-600">Create GST-compliant invoices in seconds and send them via WhatsApp or Email instantly.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="group relative flex flex-col gap-4 overflow-hidden rounded-2xl bg-white p-2 shadow-sm ring-1 ring-slate-200 transition-shadow hover:shadow-md">
+<div class="aspect-video w-full overflow-hidden rounded-xl bg-slate-100">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Financial data dashboard with charts" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCC6i0HI7RZOv3EUZc3JQsUqSWwnNz9K1r8chmk0ijqu1Hdq2V_RQhl-kUoELtuNTV0nzinXMdrdu-pYtv8BFlvcCjNIZ7vw8wMP7FvFefKY-41jEjER57pbZYmLT9dPQN6b_P0pdiDqhC6CFMmHALarZpG5a6a5RI4GqiHh3awQh5J0kGQwXVu0la4bCxhPMr7mqOQhEGXowA69mtXEKt7Hc2-_3YhL5mH2pcvRwme-1MQM9tyYGI5vmJDcD2pLVASWxoE2Mk3Yo4H');"></div>
+</div>
+<div class="px-4 pb-4">
+<div class="mb-2 flex size-10 items-center justify-center rounded-lg bg-blue-50 text-primary">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<h3 class="text-lg font-semibold text-slate-900">AI CFO Insights</h3>
+<p class="mt-2 text-sm text-slate-600">Get real-time cash flow predictions and automated expense categorization powered by AI.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="group relative flex flex-col gap-4 overflow-hidden rounded-2xl bg-white p-2 shadow-sm ring-1 ring-slate-200 transition-shadow hover:shadow-md">
+<div class="aspect-video w-full overflow-hidden rounded-xl bg-slate-100">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Document processing and organization" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrYW8r8eaKBw8BMA7evw_aINiITpG5mvLb3e6Tv08y-nhOM9jfLNzc7oJyPUjmGNVwsb4Y-ckrickVnVdH4Pg1Mr4sYrR8_1NF5Audfgaku4QhTXG-yL-B3hb8zPMlQ0ndcc_O4APNr26F4C-MWFVvqfktiBLdLFvRWFWH1stez6WHNgzUJnD_ilqP9yExkp40QXAVKGe2VEqE4-q3f8F_8SrLXdhV-PnCwW6m_u5WzFBsdbQNAIxHIiwPEEljzwUZseRW-UNKO0VZ');"></div>
+</div>
+<div class="px-4 pb-4">
+<div class="mb-2 flex size-10 items-center justify-center rounded-lg bg-blue-50 text-primary">
+<span class="material-symbols-outlined">fact_check</span>
+</div>
+<h3 class="text-lg font-semibold text-slate-900">Automated GST Compliance</h3>
+<p class="mt-2 text-sm text-slate-600">Direct filing with the GST portal, automated reconciliation, and pre-filing error checks.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="bg-slate-50 py-16 sm:py-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-2xl text-center">
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Transparent Pricing</h2>
+<p class="mt-4 text-lg text-slate-600">Choose the plan that fits your business stage.</p>
+</div>
+<div class="mt-12 grid gap-8 lg:grid-cols-3">
+<!-- Free Tier -->
+<div class="flex flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
+<h3 class="text-xl font-bold text-slate-900">Free</h3>
+<div class="mt-4 flex items-baseline gap-1">
+<span class="text-4xl font-extrabold tracking-tight text-slate-900">₹0</span>
+<span class="text-base font-medium text-slate-600">/month</span>
+</div>
+<p class="mt-2 text-sm text-slate-500">Perfect for getting started</p>
+<button class="mt-6 w-full rounded-lg bg-slate-100 py-2.5 text-center text-sm font-semibold text-slate-900 hover:bg-slate-200 transition-colors">
+                            Get Started
+                        </button>
+<ul class="mt-8 space-y-4 text-sm text-slate-700">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                Basic Invoicing
+                            </li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                GSTR-1 Reports
+                            </li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                Mobile App Access
+                            </li>
+</ul>
+</div>
+<!-- Pro Tier -->
+<div class="relative flex flex-col rounded-2xl bg-white p-8 shadow-lg ring-2 ring-primary">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-primary px-4 py-1 text-xs font-semibold text-white shadow-sm">
+                            Most Popular
+                        </div>
+<h3 class="text-xl font-bold text-slate-900">Pro</h3>
+<div class="mt-4 flex items-baseline gap-1">
+<span class="text-4xl font-extrabold tracking-tight text-slate-900">₹499</span>
+<span class="text-base font-medium text-slate-600">/month</span>
+</div>
+<p class="mt-2 text-sm text-slate-500">For growing businesses</p>
+<button class="mt-6 w-full rounded-lg bg-primary py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-primary-dark transition-colors">
+                            Start Trial
+                        </button>
+<ul class="mt-8 space-y-4 text-sm text-slate-700">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span><strong>Unlimited</strong> Invoicing</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                Auto-Reconciliation
+                            </li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                AI Cash Flow Forecasts
+                            </li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                Priority Support
+                            </li>
+</ul>
+</div>
+<!-- Growth Tier -->
+<div class="flex flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
+<h3 class="text-xl font-bold text-slate-900">Growth</h3>
+<div class="mt-4 flex items-baseline gap-1">
+<span class="text-4xl font-extrabold tracking-tight text-slate-900">₹1499</span>
+<span class="text-base font-medium text-slate-600">/month</span>
+</div>
+<p class="mt-2 text-sm text-slate-500">For scaling operations</p>
+<button class="mt-6 w-full rounded-lg bg-slate-100 py-2.5 text-center text-sm font-semibold text-slate-900 hover:bg-slate-200 transition-colors">
+                            Contact Sales
+                        </button>
+<ul class="mt-8 space-y-4 text-sm text-slate-700">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                Multi-user Access
+                            </li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                API Access
+                            </li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                Dedicated Account Manager
+                            </li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+                                Custom Reports
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative overflow-hidden bg-primary py-20 px-4 sm:px-6 lg:px-8">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+<div class="relative mx-auto max-w-4xl text-center">
+<h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                    Ready to simplify your business?
+                </h2>
+<p class="mx-auto mt-4 max-w-2xl text-lg text-blue-100">
+                    Join 50,000+ Indian businesses scaling faster with Business OS.
+                </p>
+<div class="mt-8 flex justify-center gap-4">
+<button class="inline-flex items-center justify-center rounded-lg bg-white px-8 py-3 text-base font-bold text-primary shadow-lg transition-transform hover:scale-105 hover:bg-blue-50">
+                        Get Started for Free
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-slate-200 bg-white pt-12 pb-8">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid gap-8 md:grid-cols-4 lg:grid-cols-5">
+<div class="col-span-2 lg:col-span-2">
+<div class="flex items-center gap-2 mb-4">
+<div class="flex size-6 items-center justify-center rounded bg-primary text-white">
+<span class="material-symbols-outlined text-[16px]">dataset</span>
+</div>
+<span class="text-lg font-bold text-slate-900">Business OS</span>
+</div>
+<p class="max-w-xs text-sm text-slate-500">
+                        Building the financial operating system for the next generation of Indian businesses.
+                    </p>
+</div>
+<div>
+<h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-slate-900">Product</h3>
+<ul class="space-y-3 text-sm text-slate-600">
+<li><a class="hover:text-primary" href="#">Invoicing</a></li>
+<li><a class="hover:text-primary" href="#">Accounting</a></li>
+<li><a class="hover:text-primary" href="#">GST Filing</a></li>
+<li><a class="hover:text-primary" href="#">Payroll</a></li>
+</ul>
+</div>
+<div>
+<h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-slate-900">Company</h3>
+<ul class="space-y-3 text-sm text-slate-600">
+<li><a class="hover:text-primary" href="#">About Us</a></li>
+<li><a class="hover:text-primary" href="#">Careers</a></li>
+<li><a class="hover:text-primary" href="#">Blog</a></li>
+<li><a class="hover:text-primary" href="#">Press</a></li>
+</ul>
+</div>
+<div>
+<h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-slate-900">Support</h3>
+<ul class="space-y-3 text-sm text-slate-600">
+<li><a class="hover:text-primary" href="#">Help Center</a></li>
+<li><a class="hover:text-primary" href="#">API Docs</a></li>
+<li><a class="hover:text-primary" href="#">Community</a></li>
+<li><a class="hover:text-primary" href="#">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="mt-12 border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-slate-500">© 2023 Business OS India Pvt Ltd. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-slate-600" href="#">
+<span class="sr-only">Twitter</span>
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="text-slate-400 hover:text-slate-600" href="#">
+<span class="sr-only">LinkedIn</span>
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

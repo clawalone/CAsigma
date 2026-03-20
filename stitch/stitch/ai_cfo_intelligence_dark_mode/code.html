@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI CFO Intelligence - Business OS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2463eb",
+                        "primary-dark": "#3b82f6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0F172A", 
+                        "card-dark": "#1E293B",
+                        "border-dark": "#334155",
+                        "text-main": "#F8FAFC",
+                        "text-muted": "#94A3B8"
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background-dark text-text-main min-h-screen flex flex-col overflow-x-hidden selection:bg-primary selection:text-white">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between border-b border-border-dark bg-background-dark/95 backdrop-blur-sm px-6 py-4 lg:px-10">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4C25.7818 14.2173 33.7827 22.2182 44 24C33.7827 25.7818 25.7818 33.7827 24 44C22.2182 33.7827 14.2173 25.7818 4 24C14.2173 22.2182 22.2182 14.2173 24 4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-white">Business OS</h2>
+</div>
+<div class="hidden md:flex relative group w-64">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-text-muted group-focus-within:text-primary">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="block w-full p-2.5 pl-10 text-sm text-white bg-card-dark border border-border-dark rounded-lg focus:ring-primary focus:border-primary placeholder-text-muted transition-colors" placeholder="Search insights..." required="" type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-text-muted hover:text-white text-sm font-medium transition-colors" href="#">Dashboard</a>
+<a class="text-white text-sm font-medium transition-colors border-b-2 border-primary pb-0.5" href="#">AI CFO</a>
+<a class="text-text-muted hover:text-white text-sm font-medium transition-colors" href="#">Invoices</a>
+<a class="text-text-muted hover:text-white text-sm font-medium transition-colors" href="#">Compliance</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center gap-2 bg-primary hover:bg-primary-dark text-white text-sm font-bold py-2 px-4 rounded-lg transition-colors shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span>Upgrade</span>
+</button>
+<div class="relative size-9 rounded-full overflow-hidden border border-border-dark">
+<img alt="User Profile" class="object-cover w-full h-full" data-alt="Professional business man portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz0kVpo4FXz2OkzRde2Bwd3l9VZyItK7Dk9s4_vZ1HLRL8N2SvIsb3kFVDjyD7PPyT-gGq4TVYryhUGJG88OoUUFxX5dNbQNehnx8BMpNaie9rnFX9K0F2XM58Ack-7j2g_noWoDZpCLRAOYUFpstM8XUcwAcGkaPmRLIjYLnVSPVT3G-RTgUaM4JM50CiTmeBmjOstUNAVmDX8sdJuh7TnxOzb3oIITaqtn4ASybZoWLK6J6UGRCuH0tO5RjAcbAsAt_496DSbr8r"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-[1440px] mx-auto p-4 lg:p-8 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-6">
+<!-- Left Column: Metrics & Charts -->
+<div class="flex flex-col gap-6">
+<!-- Header Section -->
+<div class="flex flex-col gap-2 mb-2">
+<div class="flex items-center gap-2 text-primary text-sm font-medium uppercase tracking-wider">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>AI Intelligence</span>
+</div>
+<h1 class="text-3xl md:text-4xl font-black text-white tracking-tight">Financial Health</h1>
+<p class="text-text-muted text-base max-w-2xl">Real-time predictive analysis for your Indian MSME. Your risk score is optimized for the current fiscal quarter.</p>
+</div>
+<!-- Key Metrics Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- Cash Runway -->
+<div class="bg-card-dark rounded-xl p-5 border border-border-dark flex flex-col justify-between hover:border-primary/50 transition-colors group">
+<div class="flex items-center justify-between mb-4">
+<span class="text-text-muted text-sm font-medium">Cash Runway</span>
+<div class="bg-red-500/10 text-red-400 p-1.5 rounded-lg">
+<span class="material-symbols-outlined text-[20px]">trending_down</span>
+</div>
+</div>
+<div>
+<div class="text-2xl font-bold text-white mb-1 group-hover:text-primary transition-colors">72 Days</div>
+<div class="text-xs text-red-400 font-medium flex items-center gap-1">
+<span>-4 days</span>
+<span class="text-text-muted">vs last month</span>
+</div>
+</div>
+<div class="w-full bg-slate-700 h-1.5 rounded-full mt-4 overflow-hidden">
+<div class="bg-gradient-to-r from-orange-500 to-red-500 h-1.5 rounded-full" style="width: 35%"></div>
+</div>
+</div>
+<!-- Risk Score -->
+<div class="bg-card-dark rounded-xl p-5 border border-border-dark flex flex-col justify-between hover:border-primary/50 transition-colors group">
+<div class="flex items-center justify-between mb-4">
+<span class="text-text-muted text-sm font-medium">Risk Score</span>
+<div class="bg-emerald-500/10 text-emerald-400 p-1.5 rounded-lg">
+<span class="material-symbols-outlined text-[20px]">shield</span>
+</div>
+</div>
+<div>
+<div class="text-2xl font-bold text-white mb-1 group-hover:text-primary transition-colors">Low (15/100)</div>
+<div class="text-xs text-emerald-400 font-medium flex items-center gap-1">
+<span>+2 points safe</span>
+<span class="text-text-muted">vs industry avg</span>
+</div>
+</div>
+<div class="w-full bg-slate-700 h-1.5 rounded-full mt-4 overflow-hidden">
+<div class="bg-emerald-500 h-1.5 rounded-full" style="width: 15%"></div>
+</div>
+</div>
+<!-- Net Margin -->
+<div class="bg-card-dark rounded-xl p-5 border border-border-dark flex flex-col justify-between hover:border-primary/50 transition-colors group">
+<div class="flex items-center justify-between mb-4">
+<span class="text-text-muted text-sm font-medium">Net Margin</span>
+<div class="bg-blue-500/10 text-blue-400 p-1.5 rounded-lg">
+<span class="material-symbols-outlined text-[20px]">show_chart</span>
+</div>
+</div>
+<div>
+<div class="text-2xl font-bold text-white mb-1 group-hover:text-primary transition-colors">18.5%</div>
+<div class="text-xs text-text-muted font-medium flex items-center gap-1">
+<span>Stable</span>
+<span class="text-text-muted">this quarter</span>
+</div>
+</div>
+<div class="w-full bg-slate-700 h-1.5 rounded-full mt-4 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 65%"></div>
+</div>
+</div>
+</div>
+<!-- Main Charts Area -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 h-full">
+<!-- Cash Flow Chart -->
+<div class="bg-card-dark rounded-xl border border-border-dark p-6 flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="text-white font-semibold text-lg">Cash Flow Projection</h3>
+<p class="text-text-muted text-sm">Next 3 Months Forecast</p>
+</div>
+<div class="text-right">
+<div class="text-2xl font-bold text-white">₹42.5L</div>
+<div class="text-xs text-emerald-400 font-medium">projected inflow</div>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-end gap-2 min-h-[180px]">
+<div class="relative h-32 w-full">
+<!-- Simple CSS Only Chart Representation -->
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 100 40">
+<defs>
+<lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#2463eb" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#2463eb" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M0 35 Q 15 35, 25 25 T 50 20 T 75 10 T 100 5 L 100 40 L 0 40 Z" fill="url(#chartGradient)"></path>
+<path d="M0 35 Q 15 35, 25 25 T 50 20 T 75 10 T 100 5" fill="none" stroke="#3b82f6" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex justify-between text-xs text-text-muted font-medium pt-2 border-t border-border-dark mt-2">
+<span>Jun 1</span>
+<span>Jun 15</span>
+<span>Jul 1</span>
+<span>Jul 15</span>
+<span>Aug 1</span>
+</div>
+</div>
+</div>
+<!-- Margin Breakdown -->
+<div class="bg-card-dark rounded-xl border border-border-dark p-6 flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="text-white font-semibold text-lg">Margin Breakdown</h3>
+<p class="text-text-muted text-sm">Where your money goes</p>
+</div>
+<button class="text-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_horiz</span>
+</button>
+</div>
+<div class="flex-1 flex flex-col justify-center gap-5">
+<!-- Item 1 -->
+<div class="flex items-center gap-3">
+<div class="w-24 text-sm text-text-muted font-medium">COGS</div>
+<div class="flex-1 h-2 bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-indigo-500 rounded-full" style="width: 45%"></div>
+</div>
+<div class="w-12 text-right text-sm font-bold text-white">45%</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center gap-3">
+<div class="w-24 text-sm text-text-muted font-medium">Marketing</div>
+<div class="flex-1 h-2 bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-purple-500 rounded-full" style="width: 25%"></div>
+</div>
+<div class="w-12 text-right text-sm font-bold text-white">25%</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center gap-3">
+<div class="w-24 text-sm text-text-muted font-medium">Operations</div>
+<div class="flex-1 h-2 bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-pink-500 rounded-full" style="width: 18%"></div>
+</div>
+<div class="w-12 text-right text-sm font-bold text-white">18%</div>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center gap-3">
+<div class="w-24 text-sm text-text-muted font-medium">Tax</div>
+<div class="flex-1 h-2 bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-orange-500 rounded-full" style="width: 12%"></div>
+</div>
+<div class="w-12 text-right text-sm font-bold text-white">12%</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Map / Regional Section Placeholder -->
+<div class="bg-card-dark rounded-xl border border-border-dark p-0 overflow-hidden relative min-h-[200px] flex flex-col md:flex-row">
+<div class="w-full md:w-1/3 bg-slate-800/50 p-6 flex flex-col justify-center gap-2 z-10">
+<h3 class="text-white font-bold text-lg">Pan-India Operations</h3>
+<p class="text-text-muted text-sm">Revenue distribution across your top 3 active states.</p>
+<div class="mt-2 flex flex-col gap-2">
+<div class="flex justify-between text-sm"><span class="text-text-muted">Maharashtra</span><span class="text-white font-medium">42%</span></div>
+<div class="flex justify-between text-sm"><span class="text-text-muted">Karnataka</span><span class="text-white font-medium">31%</span></div>
+<div class="flex justify-between text-sm"><span class="text-text-muted">Delhi NCR</span><span class="text-white font-medium">15%</span></div>
+</div>
+</div>
+<div class="absolute inset-0 md:static md:w-2/3 h-full opacity-30 md:opacity-100">
+<img class="object-cover w-full h-full mix-blend-overlay md:mix-blend-normal" data-alt="Dark abstract map interface background" data-location="India" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFYPUf51iVJQ09Dc3mDx16tA-i21yi_6jxt8Kcjb3F4McmsP-kXatnZ45sBInf0Ro4B_8stRSTJ3bKqrE8zXPGRUr5q9b6yxoElKPXM7sPgd7s1Rcp-12gx80MCD40-5_8xTMBCY3qul4Xbfwt3amM5UCHOscQ66vkhH7q1VEJfCrC8KBuj2lU7_QNEIzEyy08jqTdeVhMmBLKUCOeTR2W1nQYNpHU42MEegrcUTo9SEyYxDBfqpngU7yEjvm9Zff2LB0gAprATu7I"/>
+<div class="absolute inset-0 bg-gradient-to-r from-card-dark to-transparent md:hidden"></div>
+</div>
+</div>
+</div>
+<!-- Right Column: AI Chat Interface -->
+<div class="flex flex-col h-full min-h-[600px] bg-card-dark rounded-xl border border-border-dark overflow-hidden shadow-2xl shadow-black/20">
+<!-- Chat Header -->
+<div class="p-5 border-b border-border-dark bg-slate-800/30 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="size-10 rounded-full bg-gradient-to-tr from-primary to-purple-600 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-primary/30">
+                            AI
+                        </div>
+<div class="absolute -bottom-0.5 -right-0.5 size-3 bg-emerald-500 rounded-full border-2 border-card-dark"></div>
+</div>
+<div>
+<h3 class="font-bold text-white text-base">CFO Assistant</h3>
+<p class="text-xs text-emerald-400 font-medium flex items-center gap-1">
+<span class="inline-block size-1.5 bg-emerald-400 rounded-full animate-pulse"></span>
+                            Online &amp; Analyzing
+                        </p>
+</div>
+</div>
+<button class="text-text-muted hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<!-- Chat Messages Area -->
+<div class="flex-1 overflow-y-auto p-5 space-y-6 scrollbar-thin scrollbar-thumb-slate-700 scrollbar-track-transparent">
+<!-- System Message -->
+<div class="flex justify-center my-2">
+<span class="text-xs bg-slate-800 text-text-muted px-3 py-1 rounded-full border border-border-dark">Today, 10:23 AM</span>
+</div>
+<!-- AI Message -->
+<div class="flex gap-4 max-w-[90%]">
+<div class="size-8 rounded-full bg-gradient-to-tr from-primary to-purple-600 flex-shrink-0 flex items-center justify-center text-xs text-white font-bold mt-1">AI</div>
+<div class="space-y-2">
+<div class="bg-slate-800/50 p-4 rounded-2xl rounded-tl-none border border-border-dark text-sm text-slate-200 leading-relaxed">
+<p>Good morning! I've analyzed your GST filings and cash flow for this month. 📈</p>
+<p class="mt-2">Your <span class="text-white font-semibold">net profit margin</span> dropped by 1.2% due to increased marketing spend. Would you like a breakdown or suggestions on optimizing tax?</p>
+</div>
+<!-- Suggestion Chips -->
+<div class="flex flex-wrap gap-2 pt-1">
+<button class="text-xs bg-slate-800 hover:bg-slate-700 border border-border-dark text-primary hover:text-white px-3 py-1.5 rounded-full transition-colors">
+                                How can I reduce tax?
+                            </button>
+<button class="text-xs bg-slate-800 hover:bg-slate-700 border border-border-dark text-primary hover:text-white px-3 py-1.5 rounded-full transition-colors">
+                                Why is profit falling?
+                            </button>
+<button class="text-xs bg-slate-800 hover:bg-slate-700 border border-border-dark text-primary hover:text-white px-3 py-1.5 rounded-full transition-colors">
+                                Forecast next month
+                            </button>
+</div>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex flex-row-reverse gap-4 max-w-[90%] ml-auto">
+<div class="size-8 rounded-full bg-slate-700 flex-shrink-0 overflow-hidden mt-1 border border-border-dark">
+<img alt="User avatar" class="object-cover w-full h-full" data-alt="User avatar small" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAStc_5bfXO6TK4rwGoHR5-4NsogU1Nq1EQegjZtjOSRZs-9YZT2v6LjDUd_HzIRFqCkYXMStrzD3rMisvTrgHIoyl5dE7oq6CnyACoR92gCgbO8TIupJyQDnDVMM8PJHIk40sRCPul-XZy32ljfwsLlK8GjVd3gEQjnyCg_sYuQil3URYRfh9Q0JdYru6rAinTOkYeTvKCBSPiKw3wA1NoqpK1QANdDd4teBYHXF0GHn5RmjkSccN0CLwWHUk9NLftx0_juygq6Mte"/>
+</div>
+<div class="bg-primary text-white p-4 rounded-2xl rounded-tr-none text-sm leading-relaxed shadow-lg shadow-primary/10">
+<p>Show me the top 3 expenses that increased this week.</p>
+</div>
+</div>
+<!-- AI Response with Data -->
+<div class="flex gap-4 max-w-[90%]">
+<div class="size-8 rounded-full bg-gradient-to-tr from-primary to-purple-600 flex-shrink-0 flex items-center justify-center text-xs text-white font-bold mt-1">AI</div>
+<div class="space-y-2 w-full">
+<div class="bg-slate-800/50 p-4 rounded-2xl rounded-tl-none border border-border-dark text-sm text-slate-200 leading-relaxed w-full">
+<p class="mb-3">Here are your top rising expenses compared to last week:</p>
+<div class="space-y-3">
+<div class="bg-card-dark border border-border-dark rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-purple-500/20 text-purple-400 p-2 rounded-lg">
+<span class="material-symbols-outlined text-[18px]">campaign</span>
+</div>
+<div>
+<div class="text-white font-medium">Ads (Meta)</div>
+<div class="text-xs text-text-muted">Marketing</div>
+</div>
+</div>
+<div class="text-right">
+<div class="text-white font-bold">₹45,200</div>
+<div class="text-xs text-red-400 font-medium">▲ 12%</div>
+</div>
+</div>
+<div class="bg-card-dark border border-border-dark rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-blue-500/20 text-blue-400 p-2 rounded-lg">
+<span class="material-symbols-outlined text-[18px]">dns</span>
+</div>
+<div>
+<div class="text-white font-medium">Server Costs</div>
+<div class="text-xs text-text-muted">Operations</div>
+</div>
+</div>
+<div class="text-right">
+<div class="text-white font-bold">₹12,800</div>
+<div class="text-xs text-red-400 font-medium">▲ 8%</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Chat Input Area -->
+<div class="p-4 bg-card-dark border-t border-border-dark">
+<div class="relative flex items-end gap-2 bg-slate-800/50 border border-border-dark rounded-xl p-2 focus-within:ring-1 focus-within:ring-primary focus-within:border-primary transition-all shadow-inner">
+<button class="p-2 text-text-muted hover:text-white transition-colors rounded-lg hover:bg-slate-700 self-end">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+</button>
+<textarea class="w-full bg-transparent border-none text-white placeholder-text-muted text-sm focus:ring-0 py-3 max-h-32 resize-none" placeholder="Ask your AI CFO anything..." rows="1"></textarea>
+<div class="flex items-center gap-1 self-end pb-1 pr-1">
+<button class="p-2 text-text-muted hover:text-white transition-colors rounded-lg hover:bg-slate-700">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+<button class="p-2 bg-primary hover:bg-primary-dark text-white rounded-lg transition-colors shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+</div>
+</div>
+<div class="text-center mt-2">
+<p class="text-[10px] text-slate-500">AI predictions may vary. Verify with your chartered accountant.</p>
+</div>
+</div>
+</div>
+</main>
+</body></html>

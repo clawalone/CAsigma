@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Financial Reports - P&amp;L - Business OS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2463eb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "slate-900": "#0f172a",
+                        "slate-800": "#1e293b",
+                        "slate-500": "#64748b",
+                        "slate-200": "#e2e8f0",
+                        "slate-50": "#f8fafc",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Top Navigation -->
+<div class="w-full bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700">
+<div class="px-6 py-3 flex items-center justify-between">
+<div class="flex items-center gap-12">
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4C25.7818 14.2173 33.7827 22.2182 44 24C33.7827 25.7818 25.7818 33.7827 24 44C22.2182 33.7827 14.2173 25.7818 4 24C14.2173 22.2182 22.2182 14.2173 24 4Z"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold tracking-tight">Business OS</h2>
+</div>
+<!-- Main Nav -->
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Dashboard</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Invoices</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Expenses</a>
+<a class="text-primary font-semibold text-sm" href="#">Reports</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Compliance</a>
+</nav>
+</div>
+<!-- Right Actions -->
+<div class="flex items-center gap-4">
+<!-- Search -->
+<div class="relative hidden md:flex items-center">
+<span class="absolute left-3 text-slate-400 material-symbols-outlined text-[20px]">search</span>
+<input class="pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-700 border-none rounded-lg text-sm text-slate-900 dark:text-white focus:ring-2 focus:ring-primary w-64 placeholder:text-slate-400" placeholder="Search transactions..." type="text"/>
+</div>
+<button class="bg-primary hover:bg-blue-700 text-white text-sm font-bold py-2 px-4 rounded-lg transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>New Invoice</span>
+</button>
+<div class="size-9 rounded-full bg-slate-200 dark:bg-slate-600 bg-center bg-cover border border-slate-300 dark:border-slate-500 cursor-pointer" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3cX6BOccVarZTmAFME9i_nS6dtGhtM7LkT6hp4v9WZU4EMvKQ_WyYDunSS1AnQS2epTBcka_EsK3H_N3sMefJGXK099gF20F-NtgMBqFXR658lnZ3mtjRSpeCOMniQavVD1IkkCh0PmPHYe7nkiZJhqMdhzGjB81coJ-dfLfBaYOygW8FzzZ_DmcoeolKGLOHdDG8ArcTits8beRcoXb3uJDGyiuSV06aFfjzDD-ILz24Dzrjn2FfkT8miHz71RGiT-XHNn7Ctk5e");'></div>
+</div>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 px-6 py-8 max-w-7xl mx-auto w-full">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+<div>
+<h1 class="text-3xl font-bold text-slate-900 dark:text-white tracking-tight mb-2">Financial Statements</h1>
+<p class="text-slate-500 dark:text-slate-400">Real-time view of your business health and compliance status for FY 2024-25.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-slate-700 dark:text-slate-300 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+                    Download PDF
+                </button>
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-slate-700 dark:text-slate-300 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined text-[20px]">table_view</span>
+                    Export Excel
+                </button>
+</div>
+</div>
+<!-- Tabs -->
+<div class="border-b border-slate-200 dark:border-slate-700 mb-8">
+<div class="flex gap-8">
+<a class="pb-3 border-b-2 border-primary text-primary font-bold text-sm px-1" href="#">Profit &amp; Loss</a>
+<a class="pb-3 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 font-medium text-sm px-1 transition-colors" href="#">Cash Flow</a>
+<a class="pb-3 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 font-medium text-sm px-1 transition-colors" href="#">Balance Sheet</a>
+</div>
+</div>
+<!-- Summary Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+<div class="bg-white dark:bg-slate-800 rounded-xl p-6 border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Total Revenue</p>
+<span class="material-symbols-outlined text-emerald-500 bg-emerald-50 dark:bg-emerald-900/30 rounded-full p-1 text-[20px]">trending_up</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-1">₹45,20,000</h3>
+<p class="text-emerald-600 dark:text-emerald-400 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+                    12.5% <span class="text-slate-400 font-normal">vs last month</span>
+</p>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-6 border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Total Expenses</p>
+<span class="material-symbols-outlined text-orange-500 bg-orange-50 dark:bg-orange-900/30 rounded-full p-1 text-[20px]">trending_flat</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-1">₹32,10,000</h3>
+<p class="text-orange-600 dark:text-orange-400 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+                    5.2% <span class="text-slate-400 font-normal">vs last month</span>
+</p>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-6 border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Net Profit</p>
+<span class="material-symbols-outlined text-primary bg-primary/10 rounded-full p-1 text-[20px]">account_balance_wallet</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-1">₹13,10,000</h3>
+<p class="text-emerald-600 dark:text-emerald-400 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+                    18.0% <span class="text-slate-400 font-normal">vs last month</span>
+</p>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-6 border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Tax Liability (GST)</p>
+<span class="material-symbols-outlined text-purple-500 bg-purple-50 dark:bg-purple-900/30 rounded-full p-1 text-[20px]">receipt_long</span>
+</div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-1">₹2,35,800</h3>
+<p class="text-rose-600 dark:text-rose-400 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+                    Due in 5 days
+                </p>
+</div>
+</div>
+<!-- Chart Section -->
+<div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Revenue vs Expenses</h3>
+<div class="flex items-center gap-2">
+<select class="form-select text-sm py-1.5 px-3 border-slate-200 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 focus:ring-primary focus:border-primary">
+<option>This Financial Year</option>
+<option>Last 6 Months</option>
+<option>Last Quarter</option>
+</select>
+</div>
+</div>
+<!-- Abstract Chart Visual Representation -->
+<div class="relative w-full h-64 flex items-end justify-between gap-2 px-4">
+<!-- Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none">
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700"></div>
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700"></div>
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700"></div>
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700"></div>
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700"></div>
+</div>
+<!-- Bars (Apr) -->
+<div class="relative z-10 flex flex-col items-center justify-end h-full w-full gap-1 group">
+<div class="w-2/5 bg-primary/20 rounded-t h-[40%] group-hover:bg-primary/30 transition-colors"></div>
+<div class="w-2/5 bg-primary rounded-t h-[60%] group-hover:bg-blue-600 transition-colors shadow-sm"></div>
+<span class="text-xs text-slate-500 mt-2">Apr</span>
+</div>
+<!-- Bars (May) -->
+<div class="relative z-10 flex flex-col items-center justify-end h-full w-full gap-1 group">
+<div class="w-2/5 bg-primary/20 rounded-t h-[35%] group-hover:bg-primary/30 transition-colors"></div>
+<div class="w-2/5 bg-primary rounded-t h-[55%] group-hover:bg-blue-600 transition-colors shadow-sm"></div>
+<span class="text-xs text-slate-500 mt-2">May</span>
+</div>
+<!-- Bars (Jun) -->
+<div class="relative z-10 flex flex-col items-center justify-end h-full w-full gap-1 group">
+<div class="w-2/5 bg-primary/20 rounded-t h-[45%] group-hover:bg-primary/30 transition-colors"></div>
+<div class="w-2/5 bg-primary rounded-t h-[65%] group-hover:bg-blue-600 transition-colors shadow-sm"></div>
+<span class="text-xs text-slate-500 mt-2">Jun</span>
+</div>
+<!-- Bars (Jul) -->
+<div class="relative z-10 flex flex-col items-center justify-end h-full w-full gap-1 group">
+<div class="w-2/5 bg-primary/20 rounded-t h-[42%] group-hover:bg-primary/30 transition-colors"></div>
+<div class="w-2/5 bg-primary rounded-t h-[70%] group-hover:bg-blue-600 transition-colors shadow-sm"></div>
+<span class="text-xs text-slate-500 mt-2">Jul</span>
+</div>
+<!-- Bars (Aug) -->
+<div class="relative z-10 flex flex-col items-center justify-end h-full w-full gap-1 group">
+<div class="w-2/5 bg-primary/20 rounded-t h-[50%] group-hover:bg-primary/30 transition-colors"></div>
+<div class="w-2/5 bg-primary rounded-t h-[75%] group-hover:bg-blue-600 transition-colors shadow-sm"></div>
+<span class="text-xs text-slate-500 mt-2">Aug</span>
+</div>
+<!-- Bars (Sep) -->
+<div class="relative z-10 flex flex-col items-center justify-end h-full w-full gap-1 group">
+<div class="w-2/5 bg-primary/20 rounded-t h-[55%] group-hover:bg-primary/30 transition-colors"></div>
+<div class="w-2/5 bg-primary rounded-t h-[80%] group-hover:bg-blue-600 transition-colors shadow-sm"></div>
+<span class="text-xs text-slate-500 mt-2">Sep</span>
+</div>
+<!-- Bars (Oct) -->
+<div class="relative z-10 flex flex-col items-center justify-end h-full w-full gap-1 group">
+<div class="w-2/5 bg-primary/20 rounded-t h-[48%] group-hover:bg-primary/30 transition-colors"></div>
+<div class="w-2/5 bg-primary rounded-t h-[72%] group-hover:bg-blue-600 transition-colors shadow-sm"></div>
+<span class="text-xs text-slate-500 mt-2">Oct</span>
+</div>
+<!-- Bars (Nov) -->
+<div class="relative z-10 flex flex-col items-center justify-end h-full w-full gap-1 group">
+<div class="w-2/5 bg-primary/20 rounded-t h-[60%] group-hover:bg-primary/30 transition-colors"></div>
+<div class="w-2/5 bg-primary rounded-t h-[85%] group-hover:bg-blue-600 transition-colors shadow-sm"></div>
+<span class="text-xs text-slate-500 mt-2">Nov</span>
+</div>
+<!-- Legend -->
+<div class="absolute top-0 right-0 flex gap-4 text-xs font-medium">
+<div class="flex items-center gap-2 text-slate-600 dark:text-slate-400">
+<span class="size-3 rounded-full bg-primary"></span> Revenue
+                    </div>
+<div class="flex items-center gap-2 text-slate-600 dark:text-slate-400">
+<span class="size-3 rounded-full bg-primary/20"></span> Expenses
+                    </div>
+</div>
+</div>
+</div>
+<!-- Detailed Table Section -->
+<div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden shadow-sm">
+<div class="px-6 py-4 border-b border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-800 flex justify-between items-center">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Detailed Breakdown</h3>
+<div class="flex gap-2">
+<button class="p-1.5 text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 rounded hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+</button>
+<button class="p-1.5 text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 rounded hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-slate-50 dark:bg-slate-800/50 text-slate-500 dark:text-slate-400 text-xs uppercase tracking-wider font-semibold">
+<th class="px-6 py-4">Account Category</th>
+<th class="px-6 py-4 text-right">Oct 2024</th>
+<th class="px-6 py-4 text-right">Nov 2024</th>
+<th class="px-6 py-4 text-right">YTD Total</th>
+<th class="px-6 py-4 text-center">% of Rev</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-700">
+<!-- Revenue Group -->
+<tr class="bg-slate-50/30 dark:bg-slate-800/30">
+<td class="px-6 py-3 font-bold text-slate-800 dark:text-slate-200" colspan="5">Income</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<td class="px-6 py-3 text-sm text-slate-700 dark:text-slate-300 pl-10">Sales Revenue</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹42,00,000</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹44,50,000</td>
+<td class="px-6 py-3 text-sm text-right font-medium text-slate-900 dark:text-white">₹3,25,00,000</td>
+<td class="px-6 py-3 text-sm text-center text-slate-500">98.4%</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<td class="px-6 py-3 text-sm text-slate-700 dark:text-slate-300 pl-10">Other Income</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹50,000</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹70,000</td>
+<td class="px-6 py-3 text-sm text-right font-medium text-slate-900 dark:text-white">₹4,20,000</td>
+<td class="px-6 py-3 text-sm text-center text-slate-500">1.6%</td>
+</tr>
+<tr class="bg-slate-50/80 dark:bg-slate-800/80">
+<td class="px-6 py-3 text-sm font-bold text-slate-900 dark:text-white">Total Income</td>
+<td class="px-6 py-3 text-sm text-right font-bold text-slate-900 dark:text-white">₹42,50,000</td>
+<td class="px-6 py-3 text-sm text-right font-bold text-slate-900 dark:text-white">₹45,20,000</td>
+<td class="px-6 py-3 text-sm text-right font-bold text-slate-900 dark:text-white">₹3,29,20,000</td>
+<td class="px-6 py-3 text-sm text-center font-bold text-slate-900 dark:text-white">100%</td>
+</tr>
+<!-- Expenses Group -->
+<tr class="bg-slate-50/30 dark:bg-slate-800/30">
+<td class="px-6 py-3 font-bold text-slate-800 dark:text-slate-200 mt-4" colspan="5">Expenses</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<td class="px-6 py-3 text-sm text-slate-700 dark:text-slate-300 pl-10">Cost of Goods Sold (COGS)</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹12,00,000</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹14,50,000</td>
+<td class="px-6 py-3 text-sm text-right font-medium text-slate-900 dark:text-white">₹98,00,000</td>
+<td class="px-6 py-3 text-sm text-center text-slate-500">32.0%</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<td class="px-6 py-3 text-sm text-slate-700 dark:text-slate-300 pl-10">Payroll &amp; Salaries</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹8,50,000</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹8,50,000</td>
+<td class="px-6 py-3 text-sm text-right font-medium text-slate-900 dark:text-white">₹68,00,000</td>
+<td class="px-6 py-3 text-sm text-center text-slate-500">18.8%</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<td class="px-6 py-3 text-sm text-slate-700 dark:text-slate-300 pl-10">Marketing &amp; Advertising</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹3,20,000</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹4,10,000</td>
+<td class="px-6 py-3 text-sm text-right font-medium text-slate-900 dark:text-white">₹28,50,000</td>
+<td class="px-6 py-3 text-sm text-center text-slate-500">9.0%</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<td class="px-6 py-3 text-sm text-slate-700 dark:text-slate-300 pl-10">Operations &amp; Utilities</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹1,80,000</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹2,00,000</td>
+<td class="px-6 py-3 text-sm text-right font-medium text-slate-900 dark:text-white">₹15,20,000</td>
+<td class="px-6 py-3 text-sm text-center text-slate-500">4.4%</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
+<td class="px-6 py-3 text-sm text-slate-700 dark:text-slate-300 pl-10">Taxes (Non-GST)</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹2,50,000</td>
+<td class="px-6 py-3 text-sm text-right text-slate-700 dark:text-slate-300">₹3,00,000</td>
+<td class="px-6 py-3 text-sm text-right font-medium text-slate-900 dark:text-white">₹20,50,000</td>
+<td class="px-6 py-3 text-sm text-center text-slate-500">6.6%</td>
+</tr>
+<tr class="bg-slate-50/80 dark:bg-slate-800/80">
+<td class="px-6 py-3 text-sm font-bold text-slate-900 dark:text-white">Total Expenses</td>
+<td class="px-6 py-3 text-sm text-right font-bold text-slate-900 dark:text-white">₹28,00,000</td>
+<td class="px-6 py-3 text-sm text-right font-bold text-slate-900 dark:text-white">₹32,10,000</td>
+<td class="px-6 py-3 text-sm text-right font-bold text-slate-900 dark:text-white">₹2,30,20,000</td>
+<td class="px-6 py-3 text-sm text-center font-bold text-slate-900 dark:text-white">71.0%</td>
+</tr>
+<!-- Net Profit -->
+<tr class="bg-primary/5 dark:bg-primary/10 border-t-2 border-slate-200 dark:border-slate-600">
+<td class="px-6 py-5 text-base font-black text-primary">Net Profit / (Loss)</td>
+<td class="px-6 py-5 text-base text-right font-black text-slate-900 dark:text-white">₹14,50,000</td>
+<td class="px-6 py-5 text-base text-right font-black text-slate-900 dark:text-white">₹13,10,000</td>
+<td class="px-6 py-5 text-base text-right font-black text-slate-900 dark:text-white">₹99,00,000</td>
+<td class="px-6 py-5 text-base text-center font-bold text-emerald-600">29.0%</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-6 py-4 border-t border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 flex justify-between items-center text-sm text-slate-500 dark:text-slate-400">
+<span>Showing 1 to 10 of 24 Categories</span>
+<div class="flex gap-2">
+<button class="px-3 py-1 border border-slate-300 dark:border-slate-600 rounded hover:bg-white dark:hover:bg-slate-700 disabled:opacity-50">Previous</button>
+<button class="px-3 py-1 border border-slate-300 dark:border-slate-600 rounded hover:bg-white dark:hover:bg-slate-700">Next</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

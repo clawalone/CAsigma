@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Business OS - Subscription Plans</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2463eb",
+                        "primary-hover": "#1d4ed8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0f172a", // Deep slate blue/black
+                        "surface-dark": "#1e293b", // Lighter slate for cards
+                        "border-dark": "#334155", // Slate border
+                        "text-main": "#f8fafc",
+                        "text-muted": "#94a3b8",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-dark text-text-main font-display antialiased min-h-screen flex flex-col">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-border-dark bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-2">
+<div class="flex size-8 items-center justify-center rounded bg-primary text-white">
+<span class="material-symbols-outlined text-xl">dataset</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-white">Business OS</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-text-muted hover:text-white transition-colors" href="#">Dashboard</a>
+<a class="text-sm font-medium text-text-muted hover:text-white transition-colors" href="#">Invoices</a>
+<a class="text-sm font-medium text-text-muted hover:text-white transition-colors" href="#">Expenses</a>
+<a class="text-sm font-medium text-white transition-colors" href="#">Plans &amp; Billing</a>
+<a class="text-sm font-medium text-text-muted hover:text-white transition-colors" href="#">Reports</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center gap-3">
+<button class="rounded-lg bg-surface-dark px-3 py-1.5 text-xs font-medium text-text-muted hover:text-white border border-border-dark transition-colors">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">help</span>
+                            Help
+                        </span>
+</button>
+<div class="h-8 w-8 rounded-full bg-cover bg-center ring-2 ring-border-dark" data-alt="User profile avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAqJ8ZXyLRJF4XEcx6trGXfcGhKFLqkx1sbxn4EXwknoxzaoYl2QjF3G0yOXi3XCXXxG-2bPCFiLO2nOZNUa5S1Q4UhXw2kfMRkDbfQG1P04GdAqE2RgVz91gIY5-px70uNKn28FHZe_wcL9YMe1LuAcl-mZbK1qsYung_enEOaNTh1QTdI_YrAkVUHTJYIrVp_Q5k8ePBarlk7L7cjGiBnnwDRbGdVR--YNlF9G4DZKxdTLAqyvjkSc0Us68EI2NNWL7OCZEa779Sn');"></div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 py-10">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<!-- Header Section -->
+<div class="mb-12 text-center md:text-left md:flex md:items-end md:justify-between">
+<div class="max-w-2xl">
+<h2 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Choose the right plan for your business</h2>
+<p class="mt-4 text-lg text-text-muted">Flexible pricing for Indian MSMEs. Scale your accounting and compliance as you grow with AI-powered automation.</p>
+</div>
+<!-- Billing Toggle (Optional Visual) -->
+<div class="mt-6 flex items-center justify-center gap-3 rounded-lg bg-surface-dark p-1 ring-1 ring-border-dark md:mt-0">
+<button class="rounded-md bg-primary px-4 py-1.5 text-sm font-medium text-white shadow-sm">Monthly</button>
+<button class="rounded-md px-4 py-1.5 text-sm font-medium text-text-muted hover:text-white">Yearly <span class="ml-1 text-[10px] text-green-400 font-bold">-20%</span></button>
+</div>
+</div>
+<!-- Pricing Cards Grid -->
+<div class="grid gap-8 lg:grid-cols-3 lg:gap-8">
+<!-- Free Plan -->
+<div class="relative flex flex-col rounded-2xl border border-border-dark bg-surface-dark p-8 shadow-xl transition-transform hover:-translate-y-1">
+<div class="mb-4 flex items-center justify-between">
+<h3 class="text-lg font-bold text-white">Free</h3>
+<span class="rounded-full bg-border-dark px-3 py-1 text-xs font-medium text-text-muted">Startup</span>
+</div>
+<div class="mb-6 flex items-baseline gap-1">
+<span class="text-4xl font-black text-white">₹0</span>
+<span class="text-sm font-medium text-text-muted">/mo</span>
+</div>
+<p class="mb-6 text-sm text-text-muted">Perfect for solo entrepreneurs just getting started with GST invoicing.</p>
+<button class="mb-8 w-full rounded-lg border border-border-dark bg-transparent py-2.5 text-sm font-bold text-white hover:bg-border-dark transition-colors">
+                        Current Plan
+                    </button>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>Basic Invoicing (Unlimited)</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>Manual GST Filing</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>1 User Account</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>Email Support</span>
+</div>
+</div>
+</div>
+<!-- Pro Plan (Highlighted) -->
+<div class="relative flex flex-col rounded-2xl border-2 border-primary bg-surface-dark p-8 shadow-2xl shadow-primary/10 transition-transform hover:-translate-y-1">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-primary px-4 py-1 text-xs font-bold text-white shadow-sm">
+                        MOST POPULAR
+                    </div>
+<div class="mb-4 flex items-center justify-between">
+<h3 class="text-lg font-bold text-white">Pro</h3>
+</div>
+<div class="mb-6 flex items-baseline gap-1">
+<span class="text-4xl font-black text-white">₹999</span>
+<span class="text-sm font-medium text-text-muted">/mo</span>
+</div>
+<p class="mb-6 text-sm text-text-muted">Automate your finances with AI and stay compliant effortlessly.</p>
+<button class="mb-8 w-full rounded-lg bg-primary py-2.5 text-sm font-bold text-white hover:bg-primary-hover shadow-lg shadow-primary/25 transition-all">
+                        Upgrade to Pro
+                    </button>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3 text-sm text-white">
+<span class="material-symbols-outlined text-primary shrink-0 text-xl">check_circle</span>
+<span><strong class="font-semibold">Automated Invoicing</strong></span>
+</div>
+<div class="flex items-start gap-3 text-sm text-white">
+<span class="material-symbols-outlined text-primary shrink-0 text-xl">check_circle</span>
+<span>AI-Assisted GST Filing</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-white">
+<span class="material-symbols-outlined text-primary shrink-0 text-xl">check_circle</span>
+<span>3 User Accounts</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-white">
+<span class="material-symbols-outlined text-primary shrink-0 text-xl">check_circle</span>
+<span>Expense Tracking &amp; OCR</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-white">
+<span class="material-symbols-outlined text-primary shrink-0 text-xl">check_circle</span>
+<span>Priority Email &amp; Chat Support</span>
+</div>
+</div>
+</div>
+<!-- Growth Plan -->
+<div class="relative flex flex-col rounded-2xl border border-border-dark bg-surface-dark p-8 shadow-xl transition-transform hover:-translate-y-1">
+<div class="mb-4 flex items-center justify-between">
+<h3 class="text-lg font-bold text-white">Growth</h3>
+<span class="rounded-full bg-border-dark px-3 py-1 text-xs font-medium text-text-muted">Scaling</span>
+</div>
+<div class="mb-6 flex items-baseline gap-1">
+<span class="text-4xl font-black text-white">₹2499</span>
+<span class="text-sm font-medium text-text-muted">/mo</span>
+</div>
+<p class="mb-6 text-sm text-text-muted">Full-stack financial OS for growing teams with custom needs.</p>
+<button class="mb-8 w-full rounded-lg border border-border-dark bg-transparent py-2.5 text-sm font-bold text-white hover:bg-border-dark transition-colors">
+                        Upgrade to Growth
+                    </button>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>Everything in Pro</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>Dedicated Account Manager</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>Unlimited Users</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>API Access for ERP Integration</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-green-500 shrink-0 text-xl">check</span>
+<span>Custom Financial Reports</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Comparison Table Section -->
+<div class="mt-24">
+<h2 class="mb-8 text-2xl font-bold tracking-tight text-white">Compare Features</h2>
+<div class="overflow-hidden rounded-xl border border-border-dark bg-surface-dark shadow-sm">
+<div class="overflow-x-auto">
+<table class="w-full min-w-[800px] border-collapse text-left text-sm">
+<thead>
+<tr class="bg-background-dark/50 border-b border-border-dark">
+<th class="p-4 font-medium text-text-muted w-1/3">Feature</th>
+<th class="p-4 font-medium text-white w-1/5">Free</th>
+<th class="p-4 font-bold text-primary w-1/5">Pro</th>
+<th class="p-4 font-medium text-white w-1/5">Growth</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-dark">
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-4 text-text-muted">GST Reconciliation</td>
+<td class="p-4 text-white">Manual</td>
+<td class="p-4 font-semibold text-primary">AI-Automated</td>
+<td class="p-4 text-white">AI-Automated</td>
+</tr>
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-4 text-text-muted">E-Invoicing</td>
+<td class="p-4 text-white">Limited (10/mo)</td>
+<td class="p-4 font-semibold text-primary">Unlimited</td>
+<td class="p-4 text-white">Unlimited</td>
+</tr>
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-4 text-text-muted">Inventory Management</td>
+<td class="p-4 text-white">Basic</td>
+<td class="p-4 font-semibold text-primary">Advanced</td>
+<td class="p-4 text-white">Advanced + Multi-warehouse</td>
+</tr>
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-4 text-text-muted">Payment Gateway Fee</td>
+<td class="p-4 text-white">2% fee</td>
+<td class="p-4 font-semibold text-primary">1.5% fee</td>
+<td class="p-4 text-white">1% fee</td>
+</tr>
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-4 text-text-muted">Audit Trail History</td>
+<td class="p-4 text-white">30 days</td>
+<td class="p-4 font-semibold text-primary">1 year</td>
+<td class="p-4 text-white">Unlimited</td>
+</tr>
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-4 text-text-muted">Support SLA</td>
+<td class="p-4 text-white">48 hours</td>
+<td class="p-4 font-semibold text-primary">12 hours</td>
+<td class="p-4 text-white">1 hour dedicated</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- FAQ Teaser / CTA -->
+<div class="mt-20 rounded-2xl bg-gradient-to-r from-surface-dark to-background-dark border border-border-dark p-8 md:p-12 text-center">
+<div class="mx-auto max-w-2xl">
+<h3 class="text-2xl font-bold text-white">Still have questions?</h3>
+<p class="mt-4 text-text-muted">Our team is happy to help you find the perfect plan for your business needs.</p>
+<div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+<button class="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-bold text-background-dark hover:bg-gray-100 transition-colors">
+<span class="material-symbols-outlined">chat</span>
+                            Chat with Sales
+                        </button>
+<button class="inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-bold text-white hover:text-primary transition-colors">
+                            Read Documentation
+                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

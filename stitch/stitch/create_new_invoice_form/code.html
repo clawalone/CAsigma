@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create New Invoice - Business OS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2463eb",
+                        "primary-50": "#eff6ff",
+                        "primary-100": "#dbeafe",
+                        "primary-200": "#bfdbfe",
+                        "primary-600": "#2563eb",
+                        "primary-700": "#1d4ed8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "slate-850": "#1e293b",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light text-slate-900 font-display antialiased selection:bg-primary/20 selection:text-primary">
+<div class="flex flex-col min-h-screen">
+<!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-slate-200 bg-white px-8 py-3 shadow-sm">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-slate-900">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">dataset</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight">Business OS</h2>
+</div>
+<!-- Search Bar -->
+<div class="relative hidden w-80 md:block">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="block w-full rounded-lg border-0 bg-slate-100 py-2 pl-10 pr-3 text-sm text-slate-900 ring-1 ring-inset ring-transparent placeholder:text-slate-500 focus:bg-white focus:ring-2 focus:ring-primary sm:leading-6" placeholder="Search invoices, clients..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-sm font-medium text-slate-900 border-b-2 border-primary pb-0.5" href="#">Invoices</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Expenses</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">GST Filings</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Reports</a>
+</nav>
+<div class="flex items-center gap-3 border-l border-slate-200 pl-6">
+<button class="relative rounded-full bg-slate-100 p-1.5 text-slate-500 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute right-1 top-1 h-2 w-2 rounded-full bg-red-500 ring-2 ring-white"></span>
+</button>
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-9 w-9 ring-2 ring-white shadow-sm" data-alt="User profile photo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA15ZrafiEhI-_NbTE2It668PefAWy3CsFkop6vEVi_tPoAtP_8JRF6k80h_liuIIXuO-pHpAbkZbhsex86A1quC5Cj0-3dwGG5NNX5asaW89o8f1XUgUnWEKKfsveLsKqbQxSAOyLn-69Ehsgm1vcgRQkGCqZ7LcjHZU8xcDeNZRjnX-JOCM9sCJYZBIW6fgGk_QVyJXhRPK7Hm75CNVlMGn2o1xr4s-yfHlOLgaMRqU4J8rpq1_cbKMni_GlxC4HqLBrknxkmvZ3m");'></div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-6 py-8 md:px-12 lg:px-24">
+<div class="mx-auto max-w-7xl">
+<!-- Page Header -->
+<div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+<div>
+<div class="flex items-center gap-2 text-sm text-slate-500 mb-2">
+<a class="hover:text-primary" href="#">Invoices</a>
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<span class="text-slate-900 font-medium">New Invoice</span>
+</div>
+<h1 class="text-3xl font-bold tracking-tight text-slate-900">Create New Invoice</h1>
+<p class="mt-1 text-slate-500">Generate a GST-compliant invoice for your client.</p>
+</div>
+<div class="flex gap-3">
+<button class="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+<span class="material-symbols-outlined mr-2 text-[18px]">save</span>
+                            Save Draft
+                        </button>
+</div>
+</div>
+<!-- Form Container -->
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+<!-- Left Column (Main Form) -->
+<div class="lg:col-span-2 space-y-6">
+<!-- Client & Invoice Info Card -->
+<div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+<h3 class="flex items-center gap-2 text-lg font-bold text-slate-900 mb-6 pb-4 border-b border-slate-100">
+<span class="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[16px]">person</span>
+</span>
+                                Client Information
+                            </h3>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+<div class="col-span-2 md:col-span-1">
+<label class="mb-1.5 block text-sm font-medium text-slate-700">Client Name</label>
+<div class="relative">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<span class="material-symbols-outlined text-slate-400 text-[18px]">search</span>
+</div>
+<input class="block w-full rounded-lg border border-slate-300 bg-white py-2.5 pl-10 text-slate-900 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" placeholder="Search or enter client name" type="text"/>
+</div>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="mb-1.5 block text-sm font-medium text-slate-700">GSTIN</label>
+<input class="block w-full rounded-lg border border-slate-300 bg-white py-2.5 px-3 text-slate-900 shadow-sm focus:border-primary focus:ring-primary sm:text-sm uppercase placeholder:normal-case" placeholder="ex. 29ABCDE1234F1Z5" type="text"/>
+</div>
+<div class="col-span-2">
+<label class="mb-1.5 block text-sm font-medium text-slate-700">Billing Address</label>
+<textarea class="block w-full rounded-lg border border-slate-300 bg-white py-2 px-3 text-slate-900 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" placeholder="Enter complete billing address" rows="3"></textarea>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-slate-100">
+<h3 class="flex items-center gap-2 text-lg font-bold text-slate-900 mb-6">
+<span class="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[16px]">description</span>
+</span>
+                                    Invoice Details
+                                </h3>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+<div>
+<label class="mb-1.5 block text-sm font-medium text-slate-700">Invoice Number</label>
+<div class="flex rounded-lg shadow-sm">
+<span class="inline-flex items-center rounded-l-lg border border-r-0 border-slate-300 bg-slate-50 px-3 text-gray-500 sm:text-sm">INV-</span>
+<input class="block w-full min-w-0 flex-1 rounded-none rounded-r-lg border border-slate-300 px-3 py-2.5 text-slate-900 focus:border-primary focus:ring-primary sm:text-sm" type="text" value="00124"/>
+</div>
+</div>
+<div>
+<label class="mb-1.5 block text-sm font-medium text-slate-700">Invoice Date</label>
+<div class="relative">
+<input class="block w-full rounded-lg border border-slate-300 bg-white py-2.5 px-3 text-slate-900 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" type="date"/>
+</div>
+</div>
+<div>
+<label class="mb-1.5 block text-sm font-medium text-slate-700">Due Date</label>
+<div class="relative">
+<input class="block w-full rounded-lg border border-slate-300 bg-white py-2.5 px-3 text-slate-900 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" type="date"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Line Items -->
+<div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm overflow-hidden">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold text-slate-900">Items</h3>
+<button class="text-sm font-medium text-primary hover:text-primary-700 flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+                                    Add Custom Item
+                                </button>
+</div>
+<div class="overflow-x-auto -mx-6 px-6 pb-4">
+<table class="min-w-full text-left text-sm whitespace-nowrap">
+<thead class="bg-slate-50 text-slate-500">
+<tr>
+<th class="px-4 py-3 font-medium rounded-l-lg w-[30%]" scope="col">Item Description</th>
+<th class="px-4 py-3 font-medium w-[10%]" scope="col">HSN/SAC</th>
+<th class="px-4 py-3 font-medium w-[10%] text-right" scope="col">Qty</th>
+<th class="px-4 py-3 font-medium w-[15%] text-right" scope="col">Rate (₹)</th>
+<th class="px-4 py-3 font-medium w-[15%] text-right" scope="col">GST %</th>
+<th class="px-4 py-3 font-medium rounded-r-lg w-[15%] text-right" scope="col">Amount (₹)</th>
+<th class="px-2 py-3 w-[5%]" scope="col"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100">
+<tr class="group">
+<td class="px-4 py-3 align-top">
+<input class="block w-full rounded-md border-0 bg-transparent py-1.5 text-slate-900 placeholder:text-slate-400 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm sm:leading-6" placeholder="Item name" type="text"/>
+<input class="mt-1 block w-full rounded-md border-0 bg-transparent py-1 text-xs text-slate-500 placeholder:text-slate-400 ring-0 focus:bg-white focus:ring-0" placeholder="Add description (optional)" type="text"/>
+</td>
+<td class="px-4 py-3 align-top">
+<input class="block w-full rounded-md border-0 bg-transparent py-1.5 text-slate-900 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm text-center" placeholder="998311" type="text"/>
+</td>
+<td class="px-4 py-3 align-top">
+<input class="block w-full rounded-md border-0 bg-transparent py-1.5 text-right text-slate-900 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm" type="number" value="1"/>
+</td>
+<td class="px-4 py-3 align-top">
+<input class="block w-full rounded-md border-0 bg-transparent py-1.5 text-right text-slate-900 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm" type="number" value="15000"/>
+</td>
+<td class="px-4 py-3 align-top">
+<select class="block w-full rounded-md border-0 bg-transparent py-1.5 pl-2 pr-7 text-right text-slate-900 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm">
+<option>18%</option>
+<option>12%</option>
+<option>5%</option>
+<option>0%</option>
+</select>
+</td>
+<td class="px-4 py-4 align-top text-right font-medium text-slate-900">
+                                                ₹ 17,700.00
+                                            </td>
+<td class="px-2 py-3 align-top text-right">
+<button class="text-slate-400 hover:text-red-500 p-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</td>
+</tr>
+<tr class="group">
+<td class="px-4 py-3 align-top">
+<input class="block w-full rounded-md border-0 bg-transparent py-1.5 text-slate-900 placeholder:text-slate-400 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm sm:leading-6" placeholder="Item name" type="text"/>
+</td>
+<td class="px-4 py-3 align-top">
+<input class="block w-full rounded-md border-0 bg-transparent py-1.5 text-slate-900 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm text-center" placeholder="" type="text"/>
+</td>
+<td class="px-4 py-3 align-top">
+<input class="block w-full rounded-md border-0 bg-transparent py-1.5 text-right text-slate-900 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm" placeholder="0" type="number"/>
+</td>
+<td class="px-4 py-3 align-top">
+<input class="block w-full rounded-md border-0 bg-transparent py-1.5 text-right text-slate-900 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm" placeholder="0.00" type="number"/>
+</td>
+<td class="px-4 py-3 align-top">
+<select class="block w-full rounded-md border-0 bg-transparent py-1.5 pl-2 pr-7 text-right text-slate-900 ring-1 ring-inset ring-slate-200 focus:bg-white focus:ring-2 focus:ring-primary sm:text-sm">
+<option>18%</option>
+<option>12%</option>
+<option>5%</option>
+<option>0%</option>
+</select>
+</td>
+<td class="px-4 py-4 align-top text-right font-medium text-slate-900">
+                                                0.00
+                                            </td>
+<td class="px-2 py-3 align-top text-right">
+<button class="text-slate-400 hover:text-red-500 p-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="mt-4">
+<button class="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-dashed border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-600 hover:bg-slate-100 hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+                                    Add New Line Item
+                                </button>
+</div>
+</div>
+</div>
+<!-- Right Column (Summary & Actions) -->
+<div class="lg:col-span-1 space-y-6">
+<!-- Summary Card -->
+<div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sticky top-24">
+<h3 class="text-lg font-bold text-slate-900 mb-6 pb-4 border-b border-slate-100">Summary</h3>
+<div class="space-y-3 text-sm">
+<div class="flex justify-between text-slate-600">
+<span>Subtotal</span>
+<span class="font-medium text-slate-900">₹ 15,000.00</span>
+</div>
+<div class="flex justify-between text-slate-600">
+<span>CGST (9%)</span>
+<span class="font-medium text-slate-900">₹ 1,350.00</span>
+</div>
+<div class="flex justify-between text-slate-600">
+<span>SGST (9%)</span>
+<span class="font-medium text-slate-900">₹ 1,350.00</span>
+</div>
+<div class="flex justify-between text-slate-600 pt-2">
+<div class="flex items-center gap-1">
+<span>Discount</span>
+<button class="text-primary hover:text-primary-700 text-xs font-medium">Add</button>
+</div>
+<span class="font-medium text-slate-400">-</span>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-200">
+<div class="flex justify-between items-end">
+<div>
+<p class="text-sm font-medium text-slate-600">Total Amount</p>
+<p class="text-xs text-slate-400">Including all taxes</p>
+</div>
+<p class="text-2xl font-bold text-slate-900">₹ 17,700.00</p>
+</div>
+</div>
+<div class="mt-8 space-y-3">
+<button class="flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-md hover:bg-primary-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-all">
+<span class="material-symbols-outlined text-[20px]">send</span>
+                                    Send Invoice
+                                </button>
+<button class="flex w-full items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 shadow-sm hover:bg-slate-50 transition-all">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+                                    Preview
+                                </button>
+</div>
+<div class="mt-6 rounded-lg bg-primary-50 p-4 border border-primary-100">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">lightbulb</span>
+<div class="text-xs text-primary-700">
+<p class="font-semibold mb-1">AI Insight</p>
+<p>This client usually pays within 15 days. Consider setting a reminder for follow-up.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer area notes -->
+<div class="mt-8">
+<div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+<label class="mb-2 block text-sm font-medium text-slate-700">Terms &amp; Notes</label>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<textarea class="block w-full rounded-lg border border-slate-300 bg-white py-2 px-3 text-slate-900 shadow-sm focus:border-primary focus:ring-primary sm:text-sm placeholder:text-slate-400" placeholder="Add terms and conditions..." rows="4"></textarea>
+<div class="mt-2 flex gap-2">
+<span class="inline-flex items-center rounded-md bg-slate-100 px-2 py-1 text-xs font-medium text-slate-600 ring-1 ring-inset ring-slate-500/10 cursor-pointer hover:bg-slate-200">Net 30</span>
+<span class="inline-flex items-center rounded-md bg-slate-100 px-2 py-1 text-xs font-medium text-slate-600 ring-1 ring-inset ring-slate-500/10 cursor-pointer hover:bg-slate-200">Payment on Receipt</span>
+</div>
+</div>
+<div>
+<textarea class="block w-full rounded-lg border border-slate-300 bg-white py-2 px-3 text-slate-900 shadow-sm focus:border-primary focus:ring-primary sm:text-sm placeholder:text-slate-400" placeholder="Add a note for the customer..." rows="4"></textarea>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

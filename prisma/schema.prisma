@@ -1,0 +1,225 @@
+generator client {
+  provider = "prisma-client-js"
+  engineType = "library"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id            String             @id @default(cuid())
+  email         String             @unique
+  name          String?
+  passwordHash  String
+  createdAt     DateTime           @default(now())
+  updatedAt     DateTime           @updatedAt
+  companyRoles  UserCompanyRole[]
+}
+
+model Company {
+  id              String             @id @default(cuid())
+  name            String
+  gstNumber       String?
+  logoUrl         String?
+  bankName        String?
+  bankAccountNo   String?
+  bankIfsc        String?
+  createdAt       DateTime           @default(now())
+  updatedAt       DateTime           @updatedAt
+  users           UserCompanyRole[]
+  invoices        Invoice[]
+  expenses        Expense[]
+  transactions    Transaction[]
+  customers       Customer[]
+  subscriptions   Subscription[]
+  complianceEvents ComplianceEvent[]
+  chartOfAccounts ChartOfAccount[]
+  invites         TeamInvite[]
+}
+
+enum Role {
+  ADMIN
+  ACCOUNTANT
+  VIEWER
+}
+
+model UserCompanyRole {
+  id        String   @id @default(cuid())
+  userId    String
+  companyId String
+  role      Role     @default(VIEWER)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  company   Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, companyId])
+}
+
+model Subscription {
+  id                     String   @id @default(cuid())
+  companyId              String
+  razorpaySubscriptionId String?  @unique
+  plan                   Plan     @default(FREE)
+  status                 SubStatus @default(ACTIVE)
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+  company                Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  @@index([companyId])
+}
+
+enum Plan {
+  FREE
+  PRO
+  GROWTH
+}
+
+enum SubStatus {
+  ACTIVE
+  PAST_DUE
+  CANCELED
+  UNPAID
+}
+
+model Customer {
+  id        String    @id @default(cuid())
+  companyId String
+  name      String
+  email     String?
+  phone     String?
+  gstNumber String?
+  address   String?
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  company   Company   @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  invoices  Invoice[]
+
+  @@index([companyId])
+}
+
+model Invoice {
+  id           String        @id @default(cuid())
+  companyId    String
+  customerId   String
+  invoiceNumber String
+  status       InvoiceStatus @default(DRAFT)
+  issueDate    DateTime      @default(now())
+  dueDate      DateTime?
+  subtotal     Float         @default(0)
+  gstAmount    Float         @default(0)
+  total        Float         @default(0)
+  items        InvoiceItem[]
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  company      Company       @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  customer     Customer      @relation(fields: [customerId], references: [id])
+
+  @@index([companyId])
+}
+
+enum InvoiceStatus {
+  DRAFT
+  SENT
+  PAID
+  OVERDUE
+  CANCELLED
+}
+
+model InvoiceItem {
+  id          String  @id @default(cuid())
+  invoiceId   String
+  description String
+  quantity    Int     @default(1)
+  unitPrice   Float
+  amount      Float
+  gstRate     Float   @default(0)
+  invoice     Invoice @relation(fields: [invoiceId], references: [id], onDelete: Cascade)
+}
+
+model Expense {
+  id          String   @id @default(cuid())
+  companyId   String
+  category    String
+  description String?
+  amount      Float
+  gstAmount   Float    @default(0)
+  date        DateTime @default(now())
+  receiptUrl  String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  company     Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  @@index([companyId])
+}
+
+model Transaction {
+  id          String          @id @default(cuid())
+  companyId   String
+  type        TransactionType
+  amount      Float
+  date        DateTime        @default(now())
+  description String?
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+  company     Company         @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  @@index([companyId])
+}
+
+enum TransactionType {
+  INCOME
+  EXPENSE
+}
+
+model ComplianceEvent {
+  id          String   @id @default(cuid())
+  companyId   String
+  title       String
+  description String?
+  dueDate     DateTime
+  status      EventStatus @default(PENDING)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  company     Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  @@index([companyId])
+}
+
+enum EventStatus {
+  PENDING
+  COMPLETED
+  OVERDUE
+}
+
+model ChartOfAccount {
+  id          String   @id @default(cuid())
+  companyId   String
+  code        String
+  name        String
+  type        String // e.g., Asset, Liability, Equity, Revenue, Expense
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  company     Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  @@unique([companyId, code])
+}
+
+model TeamInvite {
+  id        String       @id @default(cuid())
+  email     String
+  companyId String
+  role      Role         @default(VIEWER)
+  status    InviteStatus @default(PENDING)
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+  company   Company      @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  @@unique([email, companyId])
+  @@index([email])
+}
+
+enum InviteStatus {
+  PENDING
+  ACCEPTED
+  DECLINED
+}

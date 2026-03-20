@@ -1,0 +1,179 @@
+MASTER BUILD PROMPT FOR ANTIGRAVITY
+
+Project Name: CAsigma
+
+CAsigma = AI-first Business Operating System for Indian businesses
+(Compliance + Accounting + Invoicing + AI CFO)
+
+This must be a full production-grade multi-tenant SaaS web application.
+
+------------------------------------------------------------------------
+
+TECH STACK REQUIREMENT
+
+Frontend: - Next.js (App Router) - TypeScript - TailwindCSS - Fully
+responsive - Component architecture matching Stitch UI
+
+Backend: - Next.js API routes OR Node/Nest backend - PostgreSQL - Prisma
+ORM - Multi-tenant architecture
+
+Authentication: - Secure auth system - Password hashing - Protected
+routes - Role-based access control
+
+Payments: - Razorpay subscription integration - Webhook handling - Plan
+enforcement
+
+AI: - LLM integration - Secure server-side processing - Context-based
+financial analysis
+
+------------------------------------------------------------------------
+
+CORE SYSTEM REQUIREMENTS
+
+Multi-tenant SaaS: Each company must have: - Data isolation via
+company_id - Owner - Team members - Roles: Admin, Accountant, Viewer -
+No cross-company data leakage
+
+------------------------------------------------------------------------
+
+DATABASE SCHEMA
+
+Implement complete relational schema including:
+
+Users Companies UserCompanyRoles Subscriptions Invoices InvoiceItems
+Customers Expenses Transactions ChartOfAccounts GSTSummaries
+ComplianceEvents AIReports Notifications
+
+All foreign keys structured. Indexes added. Soft delete where required.
+
+------------------------------------------------------------------------
+
+FEATURE IMPLEMENTATION
+
+1)  Authentication System
+
+-   Signup
+-   Login
+-   Password reset
+-   Secure session management
+-   Company creation onboarding
+-   Email validation
+-   Error handling
+-   Loading states
+
+2)  Dashboard
+
+-   Revenue (monthly, yearly)
+-   Expenses
+-   Net profit
+-   Outstanding payments
+-   Charts (revenue vs expense)
+-   Cash flow graph
+-   Top customers
+-   Recent transactions
+-   All dynamic, no mock data
+
+3)  Invoice System
+
+-   Create, edit, delete
+-   Save draft
+-   Send invoice
+-   Mark as paid
+-   Auto GST calculation
+-   Auto totals
+-   Invoice number auto-generation
+-   PDF generation
+-   Payment status tracking
+
+4)  Expense Management
+
+-   Add/edit/delete
+-   Categorize
+-   Receipt upload
+-   Monthly summary
+-   GST input credit tracking
+
+5)  Financial Reports
+
+-   Profit & Loss
+-   Cash Flow
+-   Balance Sheet
+-   GST Summary
+-   PDF export
+
+6)  Compliance Module
+
+-   Compliance calendar
+-   Due tracking
+-   Alerts
+-   Notification system
+
+7)  AI CFO Module
+
+-   Financial aggregation
+-   Cash runway calculation
+-   Margin analysis
+-   Expense anomaly detection
+-   Risk score calculation
+-   AI-generated insights
+-   Context-aware AI chat
+
+------------------------------------------------------------------------
+
+SUBSCRIPTION SYSTEM
+
+Plans: Free Pro Growth
+
+Implement: - Razorpay subscriptions - Webhooks - Plan enforcement
+middleware - Upgrade/downgrade - Cancel subscription - Billing page
+
+------------------------------------------------------------------------
+
+SETTINGS MODULE
+
+-   Company details update
+-   GST details
+-   Logo upload
+-   Team management
+-   Role assignment
+-   Notification preferences
+
+------------------------------------------------------------------------
+
+NON-FUNCTIONAL REQUIREMENTS
+
+Security: - Input validation - SQL injection prevention - Authentication
+guards - Rate limiting
+
+Performance: - Optimized queries - Pagination - Lazy loading
+
+Code Quality: - No debug leftovers - No TODO comments - No incomplete
+endpoints - Clean folder structure
+
+------------------------------------------------------------------------
+
+UI/UX REQUIREMENTS
+
+-   Light mode
+-   Dark mode
+-   Sidebar layout
+-   Top navigation
+-   Responsive behavior
+-   Loading skeletons
+-   Empty states
+-   Error states
+-   Hover states
+
+------------------------------------------------------------------------
+
+FINAL DELIVERABLE
+
+-   Fully working web app
+-   Production-ready code
+-   Environment variables configured
+-   Database migration files
+-   Deployment instructions
+-   No placeholder logic
+-   No unfinished features
+
+Everything must work end-to-end.
